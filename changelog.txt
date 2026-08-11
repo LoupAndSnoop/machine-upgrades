@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.69.23
-Date: ????
+Date: 2026-08-11
   Changes:
     - Fixed incompat with Rigor module.
     - New polish localization, thanks to Hacai!
