@@ -2,7 +2,7 @@
 --"wret-beacon-rebalance-mod". The problem is that they currently store everything into local, and not storage.
 --There are several forks, all with the same problem. Which can cause desync. All have the same interface.
 local beacon_rebalance_mods = {
-    "wret-beacon-rebalance-mod", "wret-beacon-rebalance-mod-bobs-module-fork", "wret-beacon-rebalance-mod-k2-fix"}
+    "wret-beacon-rebalance-mod", "wret-beacon-rebalance-mod-bobs-module-fork", "wret-beacon-rebalance-mod-k2-fix", "wret-beacon-rebalance2"}
 local found_mod = false
 for _, entry in pairs(beacon_rebalance_mods) do
     found_mod = found_mod or (not not script.active_mods[entry])
