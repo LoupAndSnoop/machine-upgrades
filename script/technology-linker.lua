@@ -305,9 +305,7 @@ event_lib.on_event(defines.events.on_research_finished, "tech-link-update", func
 
 --Warning around the special override setting to disable the whole mod's functionality.
 if settings.startup["mupgrade-disable"].value then
-    local DISABLED_WARNING_MESSAGE = "WARNING: Machine Upgrades was disabled in its mod settings!"
-                .. "\nPlease untick the 'disable machine upgrades' mod setting once compatibility has been restored."
-                .. "\nThis warning will repeat regularly to intentionally annoy you to make sure whatever compatibility issue gets fixed."
+    local DISABLED_WARNING_MESSAGE = {"machine-upgrades-messages.disabled-warning"}
     log(DISABLED_WARNING_MESSAGE)
     --First warning
     event_lib.on_nth_tick(1, "mupgrade-disable-warning-first", function()
